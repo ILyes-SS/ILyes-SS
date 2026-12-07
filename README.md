@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **benmaltiilyes@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+<!-- <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/ilyes-benmalti-6ab646298" target="_blank" rel="noopener noreferrer">
   <img 
@@ -19,8 +19,8 @@
     height="30" 
     width="40" 
   />
-</a>
-</p>
+</a> 
+</p>-->
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left" style="display: flex; gap: 15px; flex-wrap: wrap;"> 
