@@ -18,7 +18,7 @@ I build web apps from the database up to the last animation: 3D product sites in
 <a href="https://sailorai.vercel.app"><img src="assets/cards/sailorai.webp" width="410" alt="SailorAI: AI chat platform with projects and streaming. Next.js, AI SDK, MongoDB, Docker."></a>
 <a href="https://xboxcontrollerfan.vercel.app"><img src="assets/cards/controller.webp" width="410" alt="Wireless Controller: 3D controller that reacts to your own gamepad. React Three Fiber, Blender."></a>
 <a href="https://ecommerce-ilyes.vercel.app"><img src="assets/cards/store.webp" width="410" alt="E-commerce store: storefront, checkout and admin panel. Next.js, Supabase, Prisma, Zustand."></a>
-<a href="https://customizesneakers.vercel.app"><img src="assets/cards/sneaker.webp" width="410" alt="Form/01: sneaker configurator with every panel in live 3D. React, Three.js, TypeScript."></a>
+<a href="https://drpeper.netlify.app"><img src="assets/cards/drpepper.webp" width="410" alt="Dr Pepper: soda landing page with a 3D can. React, Three.js, GSAP."></a>
 <a href="https://to-space.netlify.app"><img src="assets/cards/tospace.webp" width="410" alt="ToSpace: landing page for a space company. React Three Fiber, GSAP, Tailwind."></a>
 <a href="https://midway-hotel.vercel.app"><img src="assets/cards/hotel.webp" width="410" alt="Midway Hotel: cinematic hero for a cliffside hotel. React, TypeScript, Vite."></a>
 <a href="https://personal-blog-tech.vercel.app"><img src="assets/cards/blog.webp" width="410" alt="Personal blog: rich text, fuzzy search, likes and comments. Next.js, Supabase, Prisma."></a>
