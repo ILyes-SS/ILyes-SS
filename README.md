@@ -22,8 +22,8 @@ I build web apps from the database up to the last animation: data tools, AI apps
 <a href="https://gym-xi-five-84.vercel.app"><img src="assets/cards/gym.webp" width="410" alt="Gym: weekly plans and a set-by-set workout tracker. Next.js, Tailwind, Supabase."></a>
 <a href="https://sailorai.vercel.app"><img src="assets/cards/sailorai.webp" width="410" alt="SailorAI: AI chat platform with projects and streaming. Next.js, AI SDK, MongoDB, Docker."></a>
 <a href="https://xboxcontrollerfan.vercel.app"><img src="assets/cards/controller.webp" width="410" alt="Wireless Controller: 3D controller that reacts to your own gamepad. React Three Fiber, Blender."></a>
-<a href="https://ecommerce-ilyes.vercel.app"><img src="assets/cards/store.webp" width="410" alt="E-commerce store: storefront, checkout and admin panel. Next.js, Supabase, Prisma, Zustand."></a>
-<a href="https://midway-hotel.vercel.app"><img src="assets/cards/hotel.webp" width="410" alt="Midway Hotel: cinematic hero for a cliffside hotel. React, TypeScript, Vite."></a>
+<!-- <a href="https://ecommerce-ilyes.vercel.app"><img src="assets/cards/store.webp" width="410" alt="E-commerce store: storefront, checkout and admin panel. Next.js, Supabase, Prisma, Zustand."></a>
+<a href="https://midway-hotel.vercel.app"><img src="assets/cards/hotel.webp" width="410" alt="Midway Hotel: cinematic hero for a cliffside hotel. React, TypeScript, Vite."></a> -->
 </p>
 
 Also live: [ToSpace](https://to-space.netlify.app), [Personal blog](https://personal-blog-tech.vercel.app), [An-ime](https://an-ime.netlify.app), [Dr Pepper](https://drpeper.netlify.app)
