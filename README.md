@@ -1,6 +1,7 @@
 <p>
 <a href="https://www.ilyesbenmalti.tech/">
   <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile-still.webp">
     <source media="(max-width: 600px)" srcset="assets/hero-mobile.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
     <img src="assets/hero.webp" width="100%" alt="Ilyes Benmalti, full-stack developer from Mostaganem, Algeria. Open my portfolio.">
@@ -8,7 +9,7 @@
 </a>
 </p>
 
-I build web apps from the database up to the last animation: data tools, AI apps, online stores and 3D product sites. The paper harbour above is a nod to Mostaganem, my home base.
+I build web apps from the database up to the last animation: data tools, AI apps, online stores and 3D product sites.
 
 **[Portfolio](https://www.ilyesbenmalti.tech/)** &nbsp;·&nbsp; **[Resume](https://www.ilyesbenmalti.tech/Resume.pdf)** &nbsp;·&nbsp; **[benmaltiilyes@gmail.com](mailto:benmaltiilyes@gmail.com)**
 
