@@ -1,13 +1,14 @@
 <p>
 <a href="https://www.ilyesbenmalti.tech/">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Ilyes Benmalti, full-stack developer from Mostaganem, Algeria. Open my portfolio.">
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+    <img src="assets/hero.webp" width="100%" alt="Ilyes Benmalti, full-stack developer from Mostaganem, Algeria. Open my portfolio.">
   </picture>
 </a>
 </p>
 
-I build web apps from the database up to the last animation: data tools, AI apps, online stores and 3D product sites. The harbour above is Mostaganem, my home base, cut out of paper.
+I build web apps from the database up to the last animation: data tools, AI apps, online stores and 3D product sites. The paper harbour above is a nod to Mostaganem, my home base.
 
 **[Portfolio](https://www.ilyesbenmalti.tech/)** &nbsp;·&nbsp; **[Resume](https://www.ilyesbenmalti.tech/Resume.pdf)** &nbsp;·&nbsp; **[benmaltiilyes@gmail.com](mailto:benmaltiilyes@gmail.com)**
 
@@ -111,4 +112,4 @@ University of Mostaganem.
 
 Tell me about it at [benmaltiilyes@gmail.com](mailto:benmaltiilyes@gmail.com). I am happy to talk about React, Tailwind, GSAP and anything with data in it.
 
-<img src="assets/footer.svg" width="100%" alt="">
+<img src="assets/footer.webp" width="100%" alt="">
